@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="Tic Tac Toe: Two players, one terminal, plain C++" /></p>
+
 # Tic Tac Toe in C++
 
 A two-player Tic Tac Toe game for the terminal, written in a single C++ file. The board is drawn as an 18×18 character grid, so cells look like cells instead of a bare 3×3 matrix.
