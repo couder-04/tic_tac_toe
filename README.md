@@ -1,92 +1,32 @@
-# TIC_TAC_TOE
 # Tic Tac Toe in C++
 
-A console-based implementation of the classic Tic Tac Toe game written in C++.  
-This project features a custom 18×18 board rendering system with ASCII characters to create a visually appealing grid instead of a plain 3×3 matrix.
+A two-player Tic Tac Toe game for the terminal, written in a single C++ file. The board is drawn as an 18×18 character grid, so cells look like cells instead of a bare 3×3 matrix.
 
----
+## Run it
 
-## Features
-- Two-player mode (Player 1 uses X, Player 2 uses O)
-- Interactive board with numbered cells (1–9)
-- Prevents overwriting an already filled cell
-- Detects and announces winners (horizontal, vertical, diagonal)
-- Declares a draw if the board is full
-- Nicely formatted ASCII board for a better visual experience
-
----
-
-## How to Run
-
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/<your-username>/tic-tac-toe-cpp.git
-   cd tic-tac-toe-cpp
-   ```
-
-2. Compile the code:
-   ```bash
-   g++ tic_tac_toe.cpp -o tic_tac_toe
-   ```
-
-3. Run the executable:
-   ```bash
-   ./tic_tac_toe
-   ```
-
----
-
-## Gameplay Instructions
-1. Enter the names of both players when prompted.
-2. Players take turns selecting a cell number (1–9):
-   ```
-   1 | 2 | 3
-   ---------
-   4 | 5 | 6
-   ---------
-   7 | 8 | 9
-   ```
-3. The board updates with X or O based on your move.
-4. The game ends when:
-   - A player aligns 3 marks horizontally, vertically, or diagonally
-   - All 9 cells are filled → Draw
-
----
-
-## Example Output
-```
-ROUND 1
-Player1 your chance:
-CHOOSE CELL NUMBER:
+```bash
+git clone https://github.com/couder-04/tic_tac_toe.git
+cd tic_tac_toe
+g++ -std=c++17 tictactoe.cpp -o tictactoe
+./tictactoe
 ```
 
-The board will be displayed like this:
+## How to play
+
+Enter both names, then take turns choosing a numbered cell. Player 1 is X and player 2 is O.
+
 ```
-   X   |       |      
--------|-------|-------
-       |   O   |      
--------|-------|-------
-       |       |   X
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
 ```
 
----
+Three in a row, column or diagonal wins. A full board is a draw. The game refuses a cell that is already taken.
 
-## Future Improvements
-- Add single-player mode with AI opponent
-- Refactor duplicated code (e.g., combine X/O win-checking functions)
-- Replace goto statements with clean loop-based input handling
-- Add color support for better visuals in the terminal
+## Possible next steps
 
----
-
-## Tech Used
-- Language: C++
-- Environment: Any standard C++ compiler (GCC, Clang, MSVC)
-
----
-
-## License
-Feel free to use, modify, and share.
-
-
-            
+- A computer opponent
+- One win check shared by X and O
+- Loops in place of the `goto` statements that handle input
